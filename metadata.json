@@ -1,0 +1,6 @@
+{
+  "name": "PVH Serviços Locais",
+  "description": "Encontre profissionais e serviços em Porto Velho direto pelo WhatsApp",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
