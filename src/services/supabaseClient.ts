@@ -3,27 +3,25 @@ import { ServiceItem } from '../types';
 import { INITIAL_SERVICES } from '../data/mockServices';
 
 const STORAGE_KEY = 'pvh_servicos_locais_data';
-const CONFIG_KEY = 'pvh_supabase_config';
 
 interface SupabaseConfig {
   url: string;
   anonKey: string;
 }
 
-export const getStoredSupabaseConfig = (): SupabaseConfig | null => {
-  try {
-    const stored = localStorage.getItem(CONFIG_KEY);
-    if (stored) {
-      return JSON.parse(stored);
-    }
-  } catch (e) {
-    console.error('Error reading Supabase config', e);
-  }
-  return null;
+// Default hardcoded Supabase credentials as requested
+export const getStoredSupabaseConfig = (): SupabaseConfig => {
+  return {
+    url: 'https://xylgvuglexypzjauzqud.supabase.co',
+    anonKey: 'sb_publishable_XsnzDLIBnAXwJE5wYGPENA_USnCJk5k'
+  };
 };
 
 export const saveSupabaseConfig = (config: SupabaseConfig) => {
-  localStorage.setItem(CONFIG_KEY, JSON.stringify(config));
+  // Kept for compatibility if admin tab saves it
+  try {
+    localStorage.setItem('pvh_supabase_config', JSON.stringify(config));
+  } catch (e) {}
 };
 
 export const getSupabaseClient = () => {
