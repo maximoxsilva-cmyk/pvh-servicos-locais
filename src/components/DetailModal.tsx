@@ -114,6 +114,10 @@ export const DetailModal: React.FC<DetailModalProps> = ({ item, onClose }) => {
             <MessageCircle className="w-5 h-5 fill-white" />
             <span>Chamar no WhatsApp Agora</span>
           </button>
+
+          <p className="text-xs text-gray-500 text-center mt-3 leading-relaxed">
+            Aviso: O PVH Serviços Locais é apenas uma vitrine de divulgação. Negociação, orçamento, pagamento e execução são tratados diretamente com o profissional, sem responsabilidade da plataforma.
+          </p>
         </div>
       </div>
     </div>

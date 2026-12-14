@@ -72,7 +72,7 @@ export default function App() {
         />
 
         {/* Content Body */}
-        <main className="flex-1 overflow-y-auto pb-28">
+        <main className="flex-1 overflow-y-auto pb-32">
           {loading ? (
             <div className="py-20 text-center text-gray-500 text-sm">
               Carregando serviços em Porto Velho...
@@ -98,6 +98,13 @@ export default function App() {
 
               {/* Seção 2 (Outros Profissionais / Gratuito) */}
               <OtherServicesSection items={otherItems} onSelect={setSelectedItem} />
+
+              {/* Disclaimer Notice */}
+              <div className="px-6 py-8 max-w-xl mx-auto">
+                <p className="text-xs text-gray-500 text-center leading-relaxed">
+                  Aviso: O PVH Serviços Locais é apenas uma vitrine de divulgação. Negociação, orçamento, pagamento e execução são tratados diretamente com o profissional, sem responsabilidade da plataforma.
+                </p>
+              </div>
             </>
           )}
         </main>
