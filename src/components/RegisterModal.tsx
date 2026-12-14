@@ -292,19 +292,21 @@ export const RegisterModal: React.FC<RegisterModalProps> = ({ isOpen, onClose, o
             </div>
 
             {/* Plan selection */}
-            <div className="bg-amber-50 p-3.5 rounded-xl border border-amber-200">
-              <label className="flex items-start gap-2.5 cursor-pointer">
+            <div className="bg-yellow-400 p-4 rounded-xl border-2 border-yellow-600 shadow-md">
+              <label className="flex items-start gap-3 cursor-pointer">
                 <input
                   type="checkbox"
                   checked={isFeatured}
                   onChange={(e) => setIsFeatured(e.target.checked)}
-                  className="w-4 h-4 text-amber-600 rounded border-gray-300 focus:ring-amber-500 mt-0.5"
+                  className="w-5 h-5 text-black accent-black rounded border-yellow-700 focus:ring-black mt-0.5 shrink-0"
                 />
                 <div>
-                  <span className="text-xs font-bold text-amber-900 block leading-tight">
+                  <span className="text-xs sm:text-sm font-extrabold text-black block leading-snug tracking-tight">
                     ⭐ Quero destaque pago (R$ 9,90 — válido por 30 dias)
                   </span>
-                  <p className="text-[11px] text-amber-700 mt-0.5">Apareça no topo com carrossel de até 4 fotos e selo dourado.</p>
+                  <p className="text-xs font-bold text-black mt-1 leading-tight">
+                    Apareça no topo com carrossel de até 4 fotos e selo dourado.
+                  </p>
                 </div>
               </label>
             </div>
